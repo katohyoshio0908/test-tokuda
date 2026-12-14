@@ -470,6 +470,133 @@
     }
 
     /* =========================
+       FLOW（参加までの流れ）
+    ========================= */
+
+    .flow-steps{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:28px;
+      list-style:none;
+    }
+
+    .flow-step{
+      background:#fff;
+      border-radius:28px;
+      padding:36px 32px;
+      box-shadow:0 10px 26px rgba(0,0,0,0.08);
+      font-size:19px;
+    }
+
+    .flow-step-num{
+      display:inline-block;
+      background:#ffd400;
+      color:#111;
+      font-weight:900;
+      font-size:16px;
+      padding:4px 16px;
+      border-radius:999px;
+      margin-bottom:14px;
+    }
+
+    .flow-step-title{
+      font-size:24px;
+      font-weight:900;
+      margin-bottom:10px;
+    }
+
+    .flow-note{
+      margin-top:28px;
+      font-size:18px;
+    }
+
+    .flow-note a{
+      color:#06a548;
+      font-weight:700;
+      text-decoration:underline;
+    }
+
+    /* =========================
+       SAFETY（ケガ・安全について）
+    ========================= */
+
+    .safety-list{
+      list-style:none;
+      font-size:20px;
+    }
+
+    .safety-list li{
+      position:relative;
+      padding-left:30px;
+      margin-bottom:16px;
+    }
+
+    .safety-list li::before{
+      content:"!";
+      position:absolute;
+      left:0;
+      top:4px;
+      width:20px;
+      height:20px;
+      border-radius:50%;
+      background:#d40000;
+      color:#fff;
+      font-size:13px;
+      font-weight:900;
+      line-height:20px;
+      text-align:center;
+    }
+
+    .safety-strong{
+      font-weight:700;
+    }
+
+    /* =========================
+       PRIVACY POLICY
+    ========================= */
+
+    .privacy{
+      background:#f6f6f6;
+      padding:60px;
+    }
+
+    .privacy-title{
+      font-size:22px;
+      font-weight:900;
+      margin-bottom:16px;
+    }
+
+    .privacy-title-next{
+      margin-top:36px;
+    }
+
+    .privacy-list{
+      font-size:15px;
+      color:#444;
+      padding-left:1.4em;
+    }
+
+    .privacy-list li{
+      margin-bottom:6px;
+    }
+
+    @media(max-width:1100px){
+      .flow-steps{
+        grid-template-columns:1fr;
+      }
+    }
+
+    @media(max-width:768px){
+      .privacy{
+        padding:40px 20px;
+      }
+
+      .safety-list{
+        font-size:17px;
+      }
+    }
+
+    /* =========================
        GALLERY
     ========================= */
 
@@ -711,7 +838,7 @@
           <div class="info-block">
             <div class="info-label">お問い合わせ</div>
             <div class="info-text">
-              詳しい場所や参加のご相談は、公式LINEからお気軽にどうぞ。
+              詳しい場所や参加・見学のご相談は、公式LINEからお気軽にどうぞ。
               <div class="line-contact">
                 <a href="https://lin.ee/Ufesh6K" target="_blank" rel="noopener">
                   <img class="line-qr" src="img/line-qr.jpg" alt="TEAM 拳王 公式LINEの友だち追加QRコード">
@@ -754,6 +881,72 @@
           loading="lazy"
           src="https://maps.google.com/maps?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E6%B5%85%E9%87%8E%E7%94%BA&t=&z=15&ie=UTF8&iwloc=&output=embed">
         </iframe>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FLOW -->
+
+  <section>
+
+    <div class="inner">
+
+      <h2 class="section-title">
+        参加までの流れ
+      </h2>
+
+      <ol class="flow-steps">
+        <li class="flow-step">
+          <span class="flow-step-num">STEP 1</span>
+          <div class="flow-step-title">公式LINEで連絡</div>
+          公式LINEを友だち追加して、参加したい日をメッセージでお知らせください。見学だけの方は「見学希望」とお書きください。
+        </li>
+        <li class="flow-step">
+          <span class="flow-step-num">STEP 2</span>
+          <div class="flow-step-title">場所をご案内</div>
+          ジムの詳しい場所と当日の入り方を、LINEでお送りします。
+        </li>
+        <li class="flow-step">
+          <span class="flow-step-num">STEP 3</span>
+          <div class="flow-step-title">当日参加</div>
+          練習日にお越しください。参加費は1回500円です。
+        </li>
+      </ol>
+
+      <p class="flow-note">
+        <strong>見学だけでもOKです。</strong>参加するか迷っている方も、まずは雰囲気を見に来てください。<br>
+        住所は番地まで公開していないため、初めての方は必ず事前に
+        <a href="https://lin.ee/Ufesh6K" target="_blank" rel="noopener">公式LINE</a>
+        からご連絡ください。
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- SAFETY -->
+
+  <section>
+
+    <div class="inner">
+
+      <h2 class="section-title">
+        ケガ・安全について
+      </h2>
+
+      <div class="about-card">
+
+        <ul class="safety-list">
+          <li class="safety-strong">練習中のケガや事故については、各自の責任でご参加ください。</li>
+          <li>体調が悪いときや、お酒を飲んだあとの参加はご遠慮ください。</li>
+          <li>組む前に、指輪・腕時計などのアクセサリーは外し、爪は短く整えてください。</li>
+          <li>負けそうなときに無理な体勢でこらえないでください。肘や肩、腕の骨折につながることがあります。</li>
+          <li>腕・肘・肩に痛みや違和感があるときは、すぐに練習をやめて周りに声をかけてください。</li>
+          <li>初めての方や不安な方は、遠慮なく声をかけてください。</li>
+        </ul>
 
       </div>
 
@@ -812,6 +1005,35 @@
         <img src="img/08.jpg" alt="TEAM 拳王のアームレスリング練習の様子 7" loading="lazy">
         <img src="img/09.jpg" alt="TEAM 拳王のアームレスリング練習の様子 8" loading="lazy">
       </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRIVACY POLICY -->
+
+  <section class="privacy" id="privacy">
+
+    <div class="inner">
+
+      <h2 class="privacy-title">プライバシーポリシー</h2>
+
+      <ul class="privacy-list">
+        <li>公式LINEでいただいたお名前やメッセージなどの情報は、お問い合わせへの返信と、練習に関するご連絡にのみ使用します。</li>
+        <li>いただいた個人情報は、法令に基づく場合を除き、ご本人の同意なく第三者に提供しません。</li>
+        <li>このサイトに掲載している写真について、掲載の取りやめを希望される場合は、公式LINEからご連絡ください。</li>
+        <li>このサイトでは、地図の表示にGoogleマップを使用しています。Googleによる情報の取り扱いは、Googleのプライバシーポリシーをご確認ください。</li>
+      </ul>
+
+      <h2 class="privacy-title privacy-title-next">セキュリティポリシー</h2>
+
+      <ul class="privacy-list">
+        <li>このサイトは閲覧専用です。ログインや入力フォーム、オンラインでの支払いはなく、サイト上で個人情報を集めることはありません。</li>
+        <li>このサイトの通信は、HTTPS（暗号化された通信）で行われています。</li>
+        <li>公式LINEでいただいた情報は、チームの管理者のみが確認し、外部に漏れないよう適切に管理します。</li>
+        <li>TEAM 拳王を名乗る不審な連絡や、身に覚えのない請求などがあった場合は、公式LINEまでお知らせください。</li>
+        <li>この方針は、必要に応じて見直すことがあります。</li>
+      </ul>
 
     </div>
 
