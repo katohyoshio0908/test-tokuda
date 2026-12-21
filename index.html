@@ -989,10 +989,6 @@
           <span class="legend-mark" style="background:#d6f0c8;">★</span>
           2027年1月9日（土）13時～ワンマッチ → 練習 → 17時～新年会
         </li>
-        <li>
-          <span class="legend-mark" style="background:#f9dccf;">予備日</span>
-          2027年12月29日（水）18時～21時
-        </li>
       </ul>
 
     </div>
@@ -1120,10 +1116,8 @@ const eventDates = [
   "2027-01-09"
 ];
 
-/* 予備日 */
-const reserveDates = [
-  "2027-12-29"
-];
+/* 予備日（必要になったら日付を入れ、HTMLの「calendar-legend」に説明を足す） */
+const reserveDates = [];
 
 function formatDate(year, month, day){
   return `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
